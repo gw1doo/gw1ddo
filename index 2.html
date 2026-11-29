@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Данис — индивидуальный футбольный тренер</title>
+<style>
+:root{--bg:#f4f7f4;--card:#fff;--text:#14201a;--muted:#5d6b63;--accent:#2f7bff;--accent2:#1649b8;--line:#dfe8e1;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1410;--card:#142019;--text:#edf5ef;--muted:#92a398;--line:#22332a}}
+:root[data-theme="dark"]{--bg:#0c1410;--card:#142019;--text:#edf5ef;--muted:#92a398;--line:#22332a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-weight:800;letter-spacing:-.02em}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:15px}
+.hero{padding:48px 0;text-align:center}
+.ball{width:104px;height:104px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;font-size:54px;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 12px 36px rgba(47,123,255,.35)}
+h1{font-size:clamp(32px,7vw,54px);line-height:1.1;letter-spacing:-.03em}
+h1 span{color:var(--accent)}
+.lead{color:var(--muted);max-width:520px;margin:16px auto 26px;font-size:18px}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line);margin-left:8px}
+section{padding:40px 0}
+h2{font-size:28px;letter-spacing:-.02em;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.card .ico{font-size:28px;margin-bottom:8px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px}
+.step b{color:var(--accent);font-size:26px}
+form{display:grid;gap:14px;max-width:520px}
+label{font-size:14px;color:var(--muted);display:grid;gap:6px}
+input,textarea{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px;width:100%}
+input:focus,textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+textarea{min-height:110px;resize:vertical}
+#ok{display:none;padding:14px 16px;border-radius:14px;background:rgba(47,123,255,.14)}
+.contacts{margin-top:18px;color:var(--muted)}
+.contacts a{color:var(--accent);text-decoration:none}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:28px 0 40px}
+.price{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.price:last-child{border-bottom:0}
+.price b{font-size:18px;white-space:nowrap;color:var(--accent)}
+.price small{display:block;color:var(--muted);font-size:14px}
+.note{color:var(--muted);font-size:14px;margin-top:12px}
+.back{display:inline-block;color:var(--accent);text-decoration:none;font-weight:600;margin-bottom:16px}
+.lead2{color:var(--muted);font-size:18px;max-width:620px}
+@media (max-width:560px){nav a:not(:last-child){display:none}.btn.ghost{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo">⚽ Данис</div>
+    <nav><a href="#services">Тренировки</a><a href="#prices">Цены</a><a href="#how">Как проходит</a><a href="#contact">Запись</a></nav>
+  </header>
+
+  <main>
+  <div id="p-home">
+    <section class="hero">
+      <div class="ball">⚽</div>
+      <h1>Индивидуальные футбольные <span>тренировки</span></h1>
+      <p class="lead">Тренирую детей от 7 лет. Помогаю улучшить технику, скорость и уверенность на поле. Программа строится под уровень и цели игрока.</p>
+      <a class="btn" href="#contact">Записаться на тренировку</a>
+      <a class="btn ghost" href="#details">Подробнее</a>
+    </section>
+
+    <section id="services">
+      <h2>Что я предлагаю</h2>
+      <div class="grid">
+        <div class="card"><div class="ico">🎯</div><h3>Техника</h3><p>Работа с мячом, передачи, удары и первое касание.</p></div>
+        <div class="card"><div class="ico">⚡</div><h3>Скорость и физика</h3><p>Ускорения, координация и выносливость для игры.</p></div>
+        <div class="card"><div class="ico">🧠</div><h3>Игровое мышление</h3><p>Выбор позиции, решения в игре, разбор ошибок.</p></div>
+        <div class="card"><div class="ico">🧤</div><h3>Вратари</h3><p>Стойка, ловля, игра на выходах и работа ногами.</p></div>
+      </div>
+    </section>
+
+    <section id="prices">
+      <h2>Прейскурант</h2>
+      <div class="card">
+        <div class="price"><div>Пробная тренировка<small>60 минут, знакомство и оценка уровня</small></div><b>1 000 ₽</b></div>
+        <div class="price"><div>Индивидуальная тренировка<small>60 минут</small></div><b>2 000 ₽</b></div>
+        <div class="price"><div>Тренировка вратаря<small>60 минут</small></div><b>2 500 ₽</b></div>
+        <div class="price"><div>Абонемент на 8 тренировок<small>скидка 10%</small></div><b>14 400 ₽</b></div>
+      </div>
+      <p class="note">Цены ориентировочные. Точную стоимость и расписание обсуждаем при записи.</p>
+    </section>
+
+    <section id="how">
+      <h2>Как проходит тренировка</h2>
+      <div class="grid">
+        <div class="card step"><b>1</b><h3>Знакомство</h3><p>Обсуждаем уровень, цели и возраст игрока.</p></div>
+        <div class="card step"><b>2</b><h3>План</h3><p>Составляю программу под конкретные задачи.</p></div>
+        <div class="card step"><b>3</b><h3>Тренировки</h3><p>Занимаемся и следим за прогрессом.</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Запись на тренировку</h2>
+      <form id="f">
+        <label>Ваше имя<input name="name" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Возраст игрока и пожелания<textarea name="msg" required></textarea></label>
+        <button class="btn" type="submit">Отправить</button>
+        <div id="ok" role="status">Спасибо! Откроется почта с готовым письмом, останется нажать «Отправить».</div>
+      </form>
+      <p class="contacts">📧 <a href="mailto:eiieieieidid@gmail.com">eiieieieidid@gmail.com</a></p>
+    </section>
+  </div>
+
+  <div id="p-details" hidden>
+    <section>
+      <a class="back" href="#">← На главную</a>
+      <h2>О тренере и занятиях</h2>
+      <p class="lead2">Меня зовут Данис, я индивидуальный футбольный тренер. Занимаюсь с детьми от 7 лет и строю тренировки под конкретного игрока: его возраст, уровень и цели.</p>
+    </section>
+
+    <section>
+      <h2>Для кого занятия</h2>
+      <div class="grid">
+        <div class="card"><div class="ico">🧒</div><h3>Начинающие</h3><p>Для тех, кто только знакомится с футболом и хочет освоить основы.</p></div>
+        <div class="card"><div class="ico">🏃</div><h3>Играющие в команде</h3><p>Для тех, кто хочет подтянуть слабые места и играть увереннее.</p></div>
+        <div class="card"><div class="ico">🧤</div><h3>Вратари</h3><p>Отдельная работа над стойкой, ловлей и игрой на выходах.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Частые вопросы</h2>
+      <div class="grid">
+        <div class="card"><h3>Что взять с собой?</h3><p>Спортивную форму, подходящую обувь и воду.</p></div>
+        <div class="card"><h3>Сколько стоит?</h3><p>Цены указаны в прейскуранте на главной странице, расписание обсуждается при записи.</p></div>
+        <div class="card"><h3>Как записаться?</h3><p>Заполните форму на главной странице или напишите на почту.</p></div>
+      </div>
+      <p style="margin-top:28px"><a class="btn" href="#contact">Записаться на тренировку</a></p>
+    </section>
+  </div>
+  </main>
+
+  <footer>© 2026 Данис · индивидуальный футбольный тренер</footer>
+</div>
+<script>
+function route(){
+  var h=location.hash.slice(1),d=(h==='details');
+  document.getElementById('p-home').hidden=d;
+  document.getElementById('p-details').hidden=!d;
+  document.title=d?'Подробнее — Данис':'Данис — индивидуальный футбольный тренер';
+  var el=(!d&&h)?document.getElementById(h):null;
+  if(el){el.scrollIntoView()}else{window.scrollTo(0,0)}
+}
+window.addEventListener('hashchange',route);
+route();
+
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var d=new FormData(e.target);
+  var body='Имя: '+d.get('name')+'\nEmail: '+d.get('email')+'\n\n'+d.get('msg');
+  document.getElementById('ok').style.display='block';
+  location.href='mailto:eiieieieidid@gmail.com?subject='+encodeURIComponent('Запись на тренировку')+'&body='+encodeURIComponent(body);
+  e.target.reset();
+});
+</script>
+</body>
+</html>
